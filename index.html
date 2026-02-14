@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AX SHOP - Diamantes</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+</head>
+<body>
+
+<header>
+<h1 class="logo">𝙰𝚇 𝚂𝙷𝙾𝙿</h1>
+<p>diamantes al mejor precio siempre</p>
+<button onclick="loginGoogle()">Login con Google</button>
+</header>
+
+<section class="panel">
+<h2>💎 Recargas Normales</h2>
+<div id="productos"></div>
+</section>
+
+<section class="panel">
+<h2>💎 Recargas Revendedores</h2>
+<input type="password" id="passRev" placeholder="Contraseña">
+<button onclick="entrarRev()">Entrar</button>
+</section>
+
+<section class="panel">
+<h2>📦 Mis Pendientes</h2>
+<div id="misPedidos"></div>
+</section>
+
+<script src="firebase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

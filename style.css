@@ -1,0 +1,31 @@
+body{
+background:#050b1f;
+font-family:Orbitron, sans-serif;
+color:white;
+text-align:center;
+}
+.logo{
+font-size:50px;
+color:#00c3ff;
+text-shadow:0 0 20px #00c3ff;
+}
+button{
+background:#0b3d91;
+border:2px solid #00c3ff;
+color:white;
+padding:10px 20px;
+border-radius:10px;
+box-shadow:0 0 10px #00c3ff;
+transition:0.3s;
+}
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #00c3ff;
+}
+.panel{
+margin:30px;
+padding:20px;
+border:1px solid #00c3ff;
+border-radius:20px;
+background:#0b132b;
+}

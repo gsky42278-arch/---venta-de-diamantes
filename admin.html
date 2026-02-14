@@ -1,0 +1,16 @@
+<h1>PANEL ADMIN</h1>
+<div id="pedidos"></div>
+<script>
+firebase.firestore().collection("pedidos").onSnapshot(s=>{
+let html="";
+s.forEach(doc=>{
+let d=doc.data();
+html+=`<p>${d.diamantes}💎 ${d.idJuego}
+<button onclick="completar('${doc.id}')">Completar</button></p>`;
+});
+document.getElementById("pedidos").innerHTML=html;
+});
+function completar(id){
+firebase.firestore().collection("pedidos").doc(id).update({estado:"completado"});
+}
+</script>
